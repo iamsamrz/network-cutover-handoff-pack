@@ -1,0 +1,7 @@
+[run]
+branch = True
+parallel = True
+source = handoff
+
+[report]
+precision = 1

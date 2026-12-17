@@ -1,0 +1,22 @@
+{
+  "outcome": "recovered",
+  "rollback_decision_at": "2026-12-20T03:35:00+00:00",
+  "rollback_completed_at": "2026-12-20T03:38:00+00:00",
+  "evaluated_at": "2026-12-20T03:42:00+00:00",
+  "checks": {
+    "Site A uplink": {
+      "status": "pass",
+      "reason": "Fresh observation matches baseline",
+      "expected": "up",
+      "observed": "up",
+      "observed_at": "2026-12-19T22:41:40-05:00"
+    },
+    "Site B routing neighbor": {
+      "status": "pass",
+      "reason": "Fresh observation matches baseline",
+      "expected": "established",
+      "observed": "established",
+      "observed_at": "2026-12-19T22:41:30-05:00"
+    }
+  }
+}
